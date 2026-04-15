@@ -1,0 +1,17 @@
+%TF.GenerationSoftware,Novarm,DipTrace,4.0.0.5*%
+%TF.CreationDate,2021-04-28T15:39:59+02:00*%
+%FSLAX35Y35*%
+%MOMM*%
+%TF.FileFunction,Drawing,Board polygon*%
+%TF.Part,Single*%
+G75*
+G01*
+%LPD*%
+G36*
+X1000000Y9800000D2*
+X9800000D1*
+Y1000000D1*
+X1000000D1*
+Y9800000D1*
+G37*
+M02*
